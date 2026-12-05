@@ -1,8 +1,8 @@
 # Heliopause Run
 
-![make.fun contest](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)
-![make.fun rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/reyxnal/makefun-heliopause-run-01/rank.svg)
-![make.fun reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/reyxnal/makefun-heliopause-run-01/reward.svg)
+[![make.fun contest](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![make.fun rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/reyxnal/makefun-heliopause-run-01/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard)
+[![make.fun reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/reyxnal/makefun-heliopause-run-01/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
 Contest: https://make.fun/bounty/best-space-exploration-game-20261204-1200
 
